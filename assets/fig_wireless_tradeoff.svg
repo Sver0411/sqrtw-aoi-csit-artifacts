@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 425" width="1040" height="425" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="1039" height="424" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="520.0" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1f2328">Realistic Nonstationary Wireless Performance &amp; Honest Robustness–Efficiency Frontier</text>
+  <text x="279.5" y="52" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">(a) Gilbert–Elliott Bursty Fading (W=1000, 20 Seeds)</text>
+  <rect x="64.0" y="62.0" width="428.0" height="48.0" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.9"/>
+  <line x1="73.0" y1="74.0" x2="93.0" y2="74.0" stroke="#566573" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <path d="M 79.80 70.80 L 86.20 77.20 M 79.80 77.20 L 86.20 70.80" stroke="#566573" stroke-width="1.8"/>
+  <text x="98.0" y="77.5" font-size="10.5" fill="#1f2328">RR-CSIT</text>
+  <line x1="211.0" y1="74.0" x2="231.0" y2="74.0" stroke="#117864" stroke-width="2.2" stroke-dasharray="2.5,3"/>
+  <polygon points="221.00,70.00 217.32,77.04 224.68,77.04" fill="#117864"/>
+  <text x="236.0" y="77.5" font-size="10.5" fill="#1f2328">SqrtW-WF</text>
+  <line x1="349.0" y1="74.0" x2="369.0" y2="74.0" stroke="#6c3483" stroke-width="2.2"/>
+  <polygon points="359.00,69.68 362.68,74.00 359.00,78.32 355.32,74.00" fill="#6c3483"/>
+  <text x="374.0" y="77.5" font-size="10.5" fill="#1f2328">MA-CSIT</text>
+  <line x1="73.0" y1="93.0" x2="93.0" y2="93.0" stroke="#c0392b" stroke-width="2.2"/>
+  <rect x="80.20" y="90.20" width="5.60" height="5.60" fill="#c0392b"/>
+  <text x="98.0" y="96.5" font-size="10.5" fill="#1f2328">Linear</text>
+  <line x1="211.0" y1="93.0" x2="231.0" y2="93.0" stroke="#d35400" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <circle cx="221.00" cy="93.00" r="3.20" fill="#ffffff" stroke="#d35400" stroke-width="1.8"/>
+  <text x="236.0" y="96.5" font-size="10.5" fill="#1f2328">Max-Weight-CSIT</text>
+  <line x1="349.0" y1="93.0" x2="369.0" y2="93.0" stroke="#1b4f72" stroke-width="2.2"/>
+  <circle cx="359.00" cy="93.00" r="3.20" fill="#1b4f72"/>
+  <text x="374.0" y="96.5" font-size="10.5" fill="#1f2328">SqrtW-MA-CSIT</text>
+  <rect x="72.0" y="128.0" width="415.0" height="232.0" fill="#fafbfc" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="96.4" y1="128.0" x2="96.4" y2="360.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="96.4" y="376.0" text-anchor="middle" font-size="10.5" fill="#57606a">5</text>
+  <line x1="137.1" y1="128.0" x2="137.1" y2="360.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="137.1" y="376.0" text-anchor="middle" font-size="10.5" fill="#57606a">10</text>
+  <line x1="218.5" y1="128.0" x2="218.5" y2="360.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="218.5" y="376.0" text-anchor="middle" font-size="10.5" fill="#57606a">20</text>
+  <line x1="462.6" y1="128.0" x2="462.6" y2="360.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="462.6" y="376.0" text-anchor="middle" font-size="10.5" fill="#57606a">50</text>
+  <line x1="72.0" y1="335.8" x2="487.0" y2="335.8" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="339.3" text-anchor="end" font-size="10.5" fill="#57606a">10</text>
+  <line x1="72.0" y1="287.5" x2="487.0" y2="287.5" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="291.0" text-anchor="end" font-size="10.5" fill="#57606a">20</text>
+  <line x1="72.0" y1="239.2" x2="487.0" y2="239.2" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="242.7" text-anchor="end" font-size="10.5" fill="#57606a">30</text>
+  <line x1="72.0" y1="190.8" x2="487.0" y2="190.8" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="194.3" text-anchor="end" font-size="10.5" fill="#57606a">40</text>
+  <line x1="72.0" y1="142.5" x2="487.0" y2="142.5" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="146.0" text-anchor="end" font-size="10.5" fill="#57606a">50</text>
+  <text x="279.5" y="398.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2328">Number of users N</text>
+  <text x="20" y="244.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2328" transform="rotate(-90 20 244.0)">Normalized Weighted Mean AoI (slots)</text>
+  <path d="M 96.41 328.63 L 137.10 297.70 L 218.47 250.98 L 462.59 146.66" fill="none" stroke="#566573" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <path d="M 92.81 325.03 L 100.01 332.23 M 92.81 332.23 L 100.01 325.03" stroke="#566573" stroke-width="1.8"/>
+  <path d="M 133.50 294.10 L 140.70 301.30 M 133.50 301.30 L 140.70 294.10" stroke="#566573" stroke-width="1.8"/>
+  <path d="M 214.87 247.38 L 222.07 254.58 M 214.87 254.58 L 222.07 247.38" stroke="#566573" stroke-width="1.8"/>
+  <path d="M 458.99 143.06 L 466.19 150.26 M 458.99 150.26 L 466.19 143.06" stroke="#566573" stroke-width="1.8"/>
+  <path d="M 96.41 345.77 L 137.10 336.56 L 218.47 315.33 L 462.59 249.24" fill="none" stroke="#117864" stroke-width="2.2" stroke-dasharray="2.5,3"/>
+  <polygon points="96.41,341.27 92.27,349.19 100.55,349.19" fill="#117864"/>
+  <polygon points="137.10,332.06 132.96,339.98 141.24,339.98" fill="#117864"/>
+  <polygon points="218.47,310.83 214.33,318.75 222.61,318.75" fill="#117864"/>
+  <polygon points="462.59,244.74 458.45,252.66 466.73,252.66" fill="#117864"/>
+  <path d="M 96.41 345.55 L 137.10 337.29 L 218.47 315.99 L 462.59 249.47" fill="none" stroke="#6c3483" stroke-width="2.2"/>
+  <polygon points="96.41,340.69 100.55,345.55 96.41,350.41 92.27,345.55" fill="#6c3483"/>
+  <polygon points="137.10,332.43 141.24,337.29 137.10,342.15 132.96,337.29" fill="#6c3483"/>
+  <polygon points="218.47,311.13 222.61,315.99 218.47,320.85 214.33,315.99" fill="#6c3483"/>
+  <polygon points="462.59,244.61 466.73,249.47 462.59,254.33 458.45,249.47" fill="#6c3483"/>
+  <path d="M 96.41 347.26 L 137.10 341.91 L 218.47 328.01 L 462.59 279.04" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+  <rect x="93.26" y="344.11" width="6.30" height="6.30" fill="#c0392b"/>
+  <rect x="133.95" y="338.76" width="6.30" height="6.30" fill="#c0392b"/>
+  <rect x="215.32" y="324.86" width="6.30" height="6.30" fill="#c0392b"/>
+  <rect x="459.44" y="275.89" width="6.30" height="6.30" fill="#c0392b"/>
+  <path d="M 96.41 348.72 L 137.10 344.62 L 218.47 334.01 L 462.59 301.94" fill="none" stroke="#d35400" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <circle cx="96.41" cy="348.72" r="3.60" fill="#ffffff" stroke="#d35400" stroke-width="1.8"/>
+  <circle cx="137.10" cy="344.62" r="3.60" fill="#ffffff" stroke="#d35400" stroke-width="1.8"/>
+  <circle cx="218.47" cy="334.01" r="3.60" fill="#ffffff" stroke="#d35400" stroke-width="1.8"/>
+  <circle cx="462.59" cy="301.94" r="3.60" fill="#ffffff" stroke="#d35400" stroke-width="1.8"/>
+  <path d="M 96.41 348.71 L 137.10 344.55 L 218.47 333.83 L 462.59 301.73" fill="none" stroke="#1b4f72" stroke-width="2.2"/>
+  <circle cx="96.41" cy="348.71" r="3.60" fill="#1b4f72"/>
+  <circle cx="137.10" cy="344.55" r="3.60" fill="#1b4f72"/>
+  <circle cx="218.47" cy="333.83" r="3.60" fill="#1b4f72"/>
+  <circle cx="462.59" cy="301.73" r="3.60" fill="#1b4f72"/>
+  <text x="450.6" y="317.7" text-anchor="end" font-size="10" font-weight="700" fill="#1b4f72">-21.6% vs. Linear</text>
+  <text x="793.5" y="52" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">(b) Paired Δ vs. Same-CSIT Max-Weight (N=50)</text>
+  <rect x="578.0" y="62.0" width="428.0" height="29.0" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.9"/>
+  <rect x="587.0" y="69.5" width="14" height="9" rx="1.5" fill="#1b4f72"/>
+  <text x="612.0" y="77.5" font-size="10.5" fill="#1f2328">SqrtW-MA-CSIT (≤ 0.26%)</text>
+  <rect x="725.0" y="69.5" width="14" height="9" rx="1.5" fill="#c0392b"/>
+  <text x="750.0" y="77.5" font-size="10.5" fill="#1f2328">Linear Greedy</text>
+  <rect x="863.0" y="69.5" width="14" height="9" rx="1.5" fill="#117864"/>
+  <text x="888.0" y="77.5" font-size="10.5" fill="#1f2328">SqrtW-WF (tradeoff)</text>
+  <rect x="586.0" y="128.0" width="415.0" height="232.0" fill="#fafbfc" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="586.0" y1="360.0" x2="1001.0" y2="360.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="363.5" text-anchor="end" font-size="10.5" fill="#57606a">+0%</text>
+  <line x1="586.0" y1="313.6" x2="1001.0" y2="313.6" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="317.1" text-anchor="end" font-size="10.5" fill="#57606a">+20%</text>
+  <line x1="586.0" y1="267.2" x2="1001.0" y2="267.2" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="270.7" text-anchor="end" font-size="10.5" fill="#57606a">+40%</text>
+  <line x1="586.0" y1="220.8" x2="1001.0" y2="220.8" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="224.3" text-anchor="end" font-size="10.5" fill="#57606a">+60%</text>
+  <line x1="586.0" y1="174.4" x2="1001.0" y2="174.4" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="177.9" text-anchor="end" font-size="10.5" fill="#57606a">+80%</text>
+  <line x1="586.0" y1="128.0" x2="1001.0" y2="128.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="131.5" text-anchor="end" font-size="10.5" fill="#57606a">+100%</text>
+  <text x="538.0" y="244.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2328" transform="rotate(-90 538.0 244.0)">Paired Δ vs. Max-Weight (%)</text>
+  <rect x="597.9" y="357.8" width="24.0" height="2.2" rx="2" fill="#1b4f72"/>
+  <text x="609.9" y="353.8" text-anchor="middle" font-size="8.6" font-weight="600" fill="#1b4f72">+0.02%</text>
+  <rect x="625.9" y="330.0" width="24.0" height="30.0" rx="2" fill="#c0392b"/>
+  <text x="637.9" y="326.0" text-anchor="middle" font-size="8.6" font-weight="600" fill="#c0392b">+12.9%</text>
+  <rect x="653.9" y="151.2" width="24.0" height="208.8" rx="2" fill="#117864"/>
+  <text x="665.9" y="147.2" text-anchor="middle" font-size="8.6" font-weight="600" fill="#117864">+90.0%</text>
+  <text x="637.9" y="375.0" text-anchor="middle" font-size="10" fill="#1f2328">Stationary</text>
+  <text x="637.9" y="388.0" text-anchor="middle" font-size="10" fill="#1f2328">(W=16)</text>
+  <rect x="701.6" y="357.8" width="24.0" height="2.2" rx="2" fill="#1b4f72"/>
+  <text x="713.6" y="353.8" text-anchor="middle" font-size="8.6" font-weight="600" fill="#1b4f72">+0.26%</text>
+  <rect x="729.6" y="295.4" width="24.0" height="64.6" rx="2" fill="#c0392b"/>
+  <text x="741.6" y="291.4" text-anchor="middle" font-size="8.6" font-weight="600" fill="#c0392b">+27.9%</text>
+  <rect x="757.6" y="211.3" width="24.0" height="148.7" rx="2" fill="#117864"/>
+  <text x="769.6" y="207.3" text-anchor="middle" font-size="8.6" font-weight="600" fill="#117864">+64.1%</text>
+  <text x="741.6" y="375.0" text-anchor="middle" font-size="10" fill="#1f2328">GE Fading</text>
+  <text x="741.6" y="388.0" text-anchor="middle" font-size="10" fill="#1f2328">(W=1000)</text>
+  <rect x="805.4" y="357.8" width="24.0" height="2.2" rx="2" fill="#1b4f72"/>
+  <text x="817.4" y="353.8" text-anchor="middle" font-size="8.6" font-weight="600" fill="#1b4f72">+0.14%</text>
+  <rect x="833.4" y="243.0" width="24.0" height="117.0" rx="2" fill="#c0392b"/>
+  <text x="845.4" y="239.0" text-anchor="middle" font-size="8.6" font-weight="600" fill="#c0392b">+50.4%</text>
+  <rect x="861.4" y="169.6" width="24.0" height="190.4" rx="2" fill="#117864"/>
+  <text x="873.4" y="165.6" text-anchor="middle" font-size="8.6" font-weight="600" fill="#117864">+82.1%</text>
+  <text x="845.4" y="375.0" text-anchor="middle" font-size="10" fill="#1f2328">Jam Low</text>
+  <text x="845.4" y="388.0" text-anchor="middle" font-size="10" fill="#1f2328">(W=1000)</text>
+  <rect x="909.1" y="357.8" width="24.0" height="2.2" rx="2" fill="#1b4f72"/>
+  <text x="921.1" y="353.8" text-anchor="middle" font-size="8.6" font-weight="600" fill="#1b4f72">+0.17%</text>
+  <rect x="937.1" y="354.5" width="24.0" height="5.5" rx="2" fill="#c0392b"/>
+  <text x="949.1" y="350.5" text-anchor="middle" font-size="8.6" font-weight="600" fill="#c0392b">+2.4%</text>
+  <rect x="965.1" y="242.0" width="24.0" height="118.0" rx="2" fill="#117864"/>
+  <text x="977.1" y="238.0" text-anchor="middle" font-size="8.6" font-weight="600" fill="#117864">+50.9%</text>
+  <text x="949.1" y="375.0" text-anchor="middle" font-size="10" fill="#1f2328">Jam High</text>
+  <text x="949.1" y="388.0" text-anchor="middle" font-size="10" fill="#1f2328">(W=1000)</text>
+</svg>

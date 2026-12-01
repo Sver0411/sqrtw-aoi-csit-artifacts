@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" width="760" height="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="759" height="389" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="380.0" y="27" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1f2328">Compiled C++17 (-O3) Scheduling Kernel Latency (N = 2 … 1024)</text>
+  <rect x="108.0" y="42.0" width="564.0" height="48.0" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.9"/>
+  <line x1="117.0" y1="54.0" x2="137.0" y2="54.0" stroke="#1b4f72" stroke-width="2.2"/>
+  <circle cx="127.00" cy="54.00" r="3.20" fill="#1b4f72"/>
+  <text x="142.0" y="57.5" font-size="10.5" fill="#1f2328">SqrtW-MA-CSIT (p = 0.55)</text>
+  <line x1="392.0" y1="54.0" x2="412.0" y2="54.0" stroke="#1b4f72" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <circle cx="402.00" cy="54.00" r="3.20" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <text x="417.0" y="57.5" font-size="10.5" fill="#1f2328">SqrtW-MA-CSIT (dense)</text>
+  <line x1="117.0" y1="73.0" x2="137.0" y2="73.0" stroke="#117864" stroke-width="2.2"/>
+  <polygon points="127.00,69.00 123.32,76.04 130.68,76.04" fill="#117864"/>
+  <text x="142.0" y="76.5" font-size="10.5" fill="#1f2328">SqrtW-WF (p = 0.55)</text>
+  <line x1="392.0" y1="73.0" x2="412.0" y2="73.0" stroke="#117864" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <polygon points="402.00,69.00 398.32,76.04 405.68,76.04" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <text x="417.0" y="76.5" font-size="10.5" fill="#1f2328">SqrtW-WF (dense)</text>
+  <rect x="78.0" y="108.0" width="646.0" height="224.0" fill="#fafbfc" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="78.0" y1="108.0" x2="78.0" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="78.0" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">2</text>
+  <line x1="149.8" y1="108.0" x2="149.8" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="149.8" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">4</text>
+  <line x1="221.6" y1="108.0" x2="221.6" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="221.6" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">8</text>
+  <line x1="293.3" y1="108.0" x2="293.3" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="293.3" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">16</text>
+  <line x1="365.1" y1="108.0" x2="365.1" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="365.1" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">32</text>
+  <line x1="436.9" y1="108.0" x2="436.9" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="436.9" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">64</text>
+  <line x1="508.7" y1="108.0" x2="508.7" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="508.7" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">128</text>
+  <line x1="580.4" y1="108.0" x2="580.4" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="580.4" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">256</text>
+  <line x1="652.2" y1="108.0" x2="652.2" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="652.2" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">512</text>
+  <line x1="724.0" y1="108.0" x2="724.0" y2="332.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="724.0" y="348.0" text-anchor="middle" font-size="10.5" fill="#57606a">1024</text>
+  <line x1="78.0" y1="315.2" x2="724.0" y2="315.2" stroke="#eaeef2" stroke-width="1"/>
+  <text x="70.0" y="318.7" text-anchor="end" font-size="10.5" fill="#57606a">0.01</text>
+  <line x1="78.0" y1="272.9" x2="724.0" y2="272.9" stroke="#eaeef2" stroke-width="1"/>
+  <text x="70.0" y="276.4" text-anchor="end" font-size="10.5" fill="#57606a">0.1</text>
+  <line x1="78.0" y1="230.7" x2="724.0" y2="230.7" stroke="#eaeef2" stroke-width="1"/>
+  <text x="70.0" y="234.2" text-anchor="end" font-size="10.5" fill="#57606a">1</text>
+  <line x1="78.0" y1="188.4" x2="724.0" y2="188.4" stroke="#eaeef2" stroke-width="1"/>
+  <text x="70.0" y="191.9" text-anchor="end" font-size="10.5" fill="#57606a">10</text>
+  <line x1="78.0" y1="146.2" x2="724.0" y2="146.2" stroke="#eaeef2" stroke-width="1"/>
+  <text x="70.0" y="149.7" text-anchor="end" font-size="10.5" fill="#57606a">100</text>
+  <line x1="78.0" y1="116.6" x2="724.0" y2="116.6" stroke="#eaeef2" stroke-width="1"/>
+  <text x="70.0" y="120.1" text-anchor="end" font-size="10.5" fill="#57606a">500</text>
+  <text x="401.0" y="370.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2328">Number of users N</text>
+  <text x="22" y="220.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2328" transform="rotate(-90 22 220.0)">Median host kernel latency (µs / slot)</text>
+  <line x1="78.0" y1="116.63" x2="724.0" y2="116.63" stroke="#d35400" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text x="86.0" y="129.6" font-size="10" font-weight="600" fill="#d35400">5G NR 30 kHz slot reference (500 µs) — &gt;280× kernel headroom at N=1024</text>
+  <path d="M 78.00 325.41 L 149.78 316.13 L 221.56 308.47 L 293.33 293.55 L 365.11 285.64 L 436.89 275.77 L 508.67 264.21 L 580.44 251.58 L 652.22 237.43 L 724.00 227.79" fill="none" stroke="#1b4f72" stroke-width="2.3"/>
+  <circle cx="78.00" cy="325.41" r="3.60" fill="#1b4f72"/>
+  <circle cx="149.78" cy="316.13" r="3.60" fill="#1b4f72"/>
+  <circle cx="221.56" cy="308.47" r="3.60" fill="#1b4f72"/>
+  <circle cx="293.33" cy="293.55" r="3.60" fill="#1b4f72"/>
+  <circle cx="365.11" cy="285.64" r="3.60" fill="#1b4f72"/>
+  <circle cx="436.89" cy="275.77" r="3.60" fill="#1b4f72"/>
+  <circle cx="508.67" cy="264.21" r="3.60" fill="#1b4f72"/>
+  <circle cx="580.44" cy="251.58" r="3.60" fill="#1b4f72"/>
+  <circle cx="652.22" cy="237.43" r="3.60" fill="#1b4f72"/>
+  <circle cx="724.00" cy="227.79" r="3.60" fill="#1b4f72"/>
+  <path d="M 78.00 322.30 L 149.78 314.80 L 221.56 306.51 L 293.33 293.28 L 365.11 279.63 L 436.89 269.22 L 508.67 257.42 L 580.44 244.75 L 652.22 232.65 L 724.00 220.22" fill="none" stroke="#1b4f72" stroke-width="2.3" stroke-dasharray="6,4"/>
+  <circle cx="78.00" cy="322.30" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="149.78" cy="314.80" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="221.56" cy="306.51" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="293.33" cy="293.28" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="365.11" cy="279.63" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="436.89" cy="269.22" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="508.67" cy="257.42" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="580.44" cy="244.75" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="652.22" cy="232.65" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="724.00" cy="220.22" r="3.60" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <path d="M 78.00 310.07 L 149.78 293.77 L 221.56 284.15 L 293.33 273.17 L 365.11 260.08 L 436.89 241.18 L 508.67 222.09 L 580.44 205.13 L 652.22 189.09 L 724.00 173.86" fill="none" stroke="#117864" stroke-width="2.3"/>
+  <polygon points="78.00,305.57 73.86,313.49 82.14,313.49" fill="#117864"/>
+  <polygon points="149.78,289.27 145.64,297.19 153.92,297.19" fill="#117864"/>
+  <polygon points="221.56,279.65 217.42,287.57 225.70,287.57" fill="#117864"/>
+  <polygon points="293.33,268.67 289.19,276.59 297.47,276.59" fill="#117864"/>
+  <polygon points="365.11,255.58 360.97,263.50 369.25,263.50" fill="#117864"/>
+  <polygon points="436.89,236.68 432.75,244.60 441.03,244.60" fill="#117864"/>
+  <polygon points="508.67,217.59 504.53,225.51 512.81,225.51" fill="#117864"/>
+  <polygon points="580.44,200.63 576.30,208.55 584.58,208.55" fill="#117864"/>
+  <polygon points="652.22,184.59 648.08,192.51 656.36,192.51" fill="#117864"/>
+  <polygon points="724.00,169.36 719.86,177.28 728.14,177.28" fill="#117864"/>
+  <path d="M 78.00 292.88 L 149.78 287.27 L 221.56 278.28 L 293.33 266.36 L 365.11 251.04 L 436.89 238.23 L 508.67 224.93 L 580.44 211.54 L 652.22 197.36 L 724.00 183.54" fill="none" stroke="#117864" stroke-width="2.3" stroke-dasharray="6,4"/>
+  <polygon points="78.00,288.38 73.86,296.30 82.14,296.30" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <polygon points="149.78,282.77 145.64,290.69 153.92,290.69" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <polygon points="221.56,273.78 217.42,281.70 225.70,281.70" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <polygon points="293.33,261.86 289.19,269.78 297.47,269.78" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <polygon points="365.11,246.54 360.97,254.46 369.25,254.46" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <polygon points="436.89,233.73 432.75,241.65 441.03,241.65" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <polygon points="508.67,220.43 504.53,228.35 512.81,228.35" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <polygon points="580.44,207.04 576.30,214.96 584.58,214.96" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <polygon points="652.22,192.86 648.08,200.78 656.36,200.78" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <polygon points="724.00,179.04 719.86,186.96 728.14,186.96" fill="#ffffff" stroke="#117864" stroke-width="1.6"/>
+  <text x="714.0" y="243.8" text-anchor="end" font-size="10" font-weight="700" fill="#1b4f72">1.17–1.77 µs (4.2 KB)</text>
+  <text x="714.0" y="165.9" text-anchor="end" font-size="10" font-weight="700" fill="#117864">13.05–22.10 µs (28.8 KB)</text>
+</svg>

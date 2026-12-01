@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 445" width="1040" height="445" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="1039" height="444" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <text x="520.0" y="27" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1f2328">Adversarial Competitive Breakthroughs: Weight-Skew Immunity &amp; O(1) Scaling</text>
+  <text x="279.5" y="52" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">(a) Adversarial Weight-Skew Stress (N=2 Core / N=8 Padded)</text>
+  <rect x="64.0" y="62.0" width="430.0" height="67.0" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.9"/>
+  <line x1="73.0" y1="74.0" x2="93.0" y2="74.0" stroke="#c0392b" stroke-width="2.2"/>
+  <rect x="80.20" y="71.20" width="5.60" height="5.60" fill="#c0392b"/>
+  <text x="98.0" y="77.5" font-size="10.5" fill="#1f2328">Linear Greedy (1 + √W collapse)</text>
+  <line x1="281.0" y1="74.0" x2="301.0" y2="74.0" stroke="#1b4f72" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <text x="306.0" y="77.5" font-size="10.5" fill="#1f2328">Det. All-N UB (3 + 2√2 ≈ 5.83)</text>
+  <line x1="73.0" y1="93.0" x2="93.0" y2="93.0" stroke="#1b4f72" stroke-width="2.2"/>
+  <circle cx="83.00" cy="93.00" r="3.20" fill="#1b4f72"/>
+  <text x="98.0" y="96.5" font-size="10.5" fill="#1f2328">SqrtW-MA-CSIT (measured)</text>
+  <line x1="281.0" y1="93.0" x2="301.0" y2="93.0" stroke="#117864" stroke-width="2.2" stroke-dasharray="2.5,3"/>
+  <text x="306.0" y="96.5" font-size="10.5" fill="#1f2328">SqrtW-WF UB (2 + √3 ≈ 3.73)</text>
+  <line x1="73.0" y1="112.0" x2="93.0" y2="112.0" stroke="#117864" stroke-width="2.2"/>
+  <polygon points="83.00,108.00 79.32,115.04 86.68,115.04" fill="#117864"/>
+  <text x="98.0" y="115.5" font-size="10.5" fill="#1f2328">SqrtW-WF (measured)</text>
+  <line x1="281.0" y1="112.0" x2="301.0" y2="112.0" stroke="#566573" stroke-width="2.2" stroke-dasharray="6,3,2,3"/>
+  <text x="306.0" y="115.5" font-size="10.5" fill="#1f2328">Exact N=2 Det. UB (2.00)</text>
+  <rect x="72.0" y="148.0" width="415.0" height="232.0" fill="#fafbfc" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="72.0" y1="148.0" x2="72.0" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="72.0" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">1</text>
+  <line x1="175.8" y1="148.0" x2="175.8" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="175.8" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">10</text>
+  <line x1="279.5" y1="148.0" x2="279.5" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="279.5" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">10²</text>
+  <line x1="383.2" y1="148.0" x2="383.2" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="383.2" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">10³</text>
+  <line x1="487.0" y1="148.0" x2="487.0" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="487.0" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">10⁴</text>
+  <line x1="72.0" y1="380.0" x2="487.0" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="383.5" text-anchor="end" font-size="10.5" fill="#57606a">1×</text>
+  <line x1="72.0" y1="347.5" x2="487.0" y2="347.5" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="351.0" text-anchor="end" font-size="10.5" fill="#57606a">2×</text>
+  <line x1="72.0" y1="314.9" x2="487.0" y2="314.9" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="318.4" text-anchor="end" font-size="10.5" fill="#57606a">4×</text>
+  <line x1="72.0" y1="271.9" x2="487.0" y2="271.9" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="275.4" text-anchor="end" font-size="10.5" fill="#57606a">10×</text>
+  <line x1="72.0" y1="220.3" x2="487.0" y2="220.3" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="223.8" text-anchor="end" font-size="10.5" fill="#57606a">30×</text>
+  <line x1="72.0" y1="163.8" x2="487.0" y2="163.8" stroke="#eaeef2" stroke-width="1"/>
+  <text x="64.0" y="167.3" text-anchor="end" font-size="10.5" fill="#57606a">100×</text>
+  <text x="279.5" y="418.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2328">Weight skew W = max wᵢ / min wᵢ</text>
+  <text x="20" y="264.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2328" transform="rotate(-90 20 264.0)">Cost / Exact Offline OPT</text>
+  <line x1="72.0" y1="297.24" x2="487.0" y2="297.24" stroke="#1b4f72" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <line x1="72.0" y1="318.17" x2="487.0" y2="318.17" stroke="#117864" stroke-width="1.8" stroke-dasharray="2.5,3"/>
+  <line x1="72.0" y1="347.46" x2="487.0" y2="347.46" stroke="#566573" stroke-width="1.8" stroke-dasharray="6,3,2,3"/>
+  <path d="M 72.00 347.61 L 103.23 339.15 L 134.46 328.42 L 175.75 313.05 L 248.27 281.96 L 279.50 267.42 L 383.25 216.39 L 487.00 163.33" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+  <rect x="68.67" y="344.28" width="6.65" height="6.65" fill="#c0392b"/>
+  <rect x="99.91" y="335.82" width="6.65" height="6.65" fill="#c0392b"/>
+  <rect x="131.14" y="325.10" width="6.65" height="6.65" fill="#c0392b"/>
+  <rect x="172.43" y="309.72" width="6.65" height="6.65" fill="#c0392b"/>
+  <rect x="244.94" y="278.63" width="6.65" height="6.65" fill="#c0392b"/>
+  <rect x="276.18" y="264.10" width="6.65" height="6.65" fill="#c0392b"/>
+  <rect x="379.93" y="213.06" width="6.65" height="6.65" fill="#c0392b"/>
+  <rect x="483.68" y="160.00" width="6.65" height="6.65" fill="#c0392b"/>
+  <path d="M 72.00 347.61 L 103.23 360.40 L 134.46 362.18 L 175.75 361.54 L 248.27 364.86 L 279.50 361.04 L 383.25 361.93 L 487.00 360.97" fill="none" stroke="#1b4f72" stroke-width="2.4"/>
+  <circle cx="72.00" cy="347.61" r="3.80" fill="#1b4f72"/>
+  <circle cx="103.23" cy="360.40" r="3.80" fill="#1b4f72"/>
+  <circle cx="134.46" cy="362.18" r="3.80" fill="#1b4f72"/>
+  <circle cx="175.75" cy="361.54" r="3.80" fill="#1b4f72"/>
+  <circle cx="248.27" cy="364.86" r="3.80" fill="#1b4f72"/>
+  <circle cx="279.50" cy="361.04" r="3.80" fill="#1b4f72"/>
+  <circle cx="383.25" cy="361.93" r="3.80" fill="#1b4f72"/>
+  <circle cx="487.00" cy="360.97" r="3.80" fill="#1b4f72"/>
+  <path d="M 72.00 357.55 L 103.23 361.65 L 134.46 360.96 L 175.75 359.76 L 248.27 358.50 L 279.50 358.19 L 383.25 357.66 L 487.00 357.49" fill="none" stroke="#117864" stroke-width="2.4"/>
+  <polygon points="72.00,352.80 67.63,361.16 76.37,361.16" fill="#117864"/>
+  <polygon points="103.23,356.90 98.86,365.26 107.60,365.26" fill="#117864"/>
+  <polygon points="134.46,356.21 130.09,364.57 138.83,364.57" fill="#117864"/>
+  <polygon points="175.75,355.01 171.38,363.37 180.12,363.37" fill="#117864"/>
+  <polygon points="248.27,353.75 243.90,362.11 252.64,362.11" fill="#117864"/>
+  <polygon points="279.50,353.44 275.13,361.80 283.87,361.80" fill="#117864"/>
+  <polygon points="383.25,352.91 378.88,361.27 387.62,361.27" fill="#117864"/>
+  <polygon points="487.00,352.74 482.63,361.10 491.37,361.10" fill="#117864"/>
+  <text x="479.0" y="156.3" text-anchor="end" font-size="10.5" font-weight="700" fill="#c0392b">101.00× OPT</text>
+  <text x="479.0" y="375.0" text-anchor="end" font-size="10" font-weight="700" fill="#1b4f72">1.50× (SqrtW)</text>
+  <text x="793.5" y="52" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1f2328">(b) Competitive Ratio Scaling Across Network Size N</text>
+  <rect x="578.0" y="62.0" width="430.0" height="67.0" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="0.9"/>
+  <line x1="587.0" y1="74.0" x2="607.0" y2="74.0" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <text x="612.0" y="77.5" font-size="10.5" fill="#1f2328">No-CSIT Ref. (2N²)</text>
+  <line x1="795.0" y1="74.0" x2="815.0" y2="74.0" stroke="#1b4f72" stroke-width="2.2"/>
+  <text x="820.0" y="77.5" font-size="10.5" fill="#1f2328">SqrtW-MA-CSIT All-N UB</text>
+  <line x1="587.0" y1="93.0" x2="607.0" y2="93.0" stroke="#117864" stroke-width="2.2"/>
+  <text x="612.0" y="96.5" font-size="10.5" fill="#1f2328">SqrtW-WF UB (2+√3; -36%)</text>
+  <line x1="795.0" y1="93.0" x2="815.0" y2="93.0" stroke="#1b4f72" stroke-width="2.2" stroke-dasharray="2.5,3"/>
+  <circle cx="805.00" cy="93.00" r="3.20" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <text x="820.0" y="96.5" font-size="10.5" fill="#1f2328">Halving Det. LB Lₘ</text>
+  <line x1="587.0" y1="112.0" x2="607.0" y2="112.0" stroke="#6c3483" stroke-width="2.2" stroke-dasharray="6,3,2,3"/>
+  <text x="612.0" y="115.5" font-size="10.5" fill="#1f2328">Rand. Asymptotic LB (&gt;2.79)</text>
+  <polygon points="805.00,107.14 809.14,112.00 805.00,116.86 800.86,112.00" fill="#d35400"/>
+  <text x="820.0" y="115.5" font-size="10.5" fill="#1f2328">Exact d₂=2, d₃=2.477 / r₄&lt;3.099</text>
+  <rect x="586.0" y="148.0" width="415.0" height="232.0" fill="#fafbfc" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="586.0" y1="148.0" x2="586.0" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="586.0" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">2</text>
+  <line x1="669.0" y1="148.0" x2="669.0" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="669.0" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">4</text>
+  <line x1="752.0" y1="148.0" x2="752.0" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="752.0" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">8</text>
+  <line x1="835.0" y1="148.0" x2="835.0" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="835.0" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">16</text>
+  <line x1="918.0" y1="148.0" x2="918.0" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="918.0" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">32</text>
+  <line x1="1001.0" y1="148.0" x2="1001.0" y2="380.0" stroke="#eaeef2" stroke-width="1"/>
+  <text x="1001.0" y="396.0" text-anchor="middle" font-size="10.5" fill="#57606a">64</text>
+  <line x1="586.0" y1="370.9" x2="1001.0" y2="370.9" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="374.4" text-anchor="end" font-size="10.5" fill="#57606a">2</text>
+  <line x1="586.0" y1="347.7" x2="1001.0" y2="347.7" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="351.2" text-anchor="end" font-size="10.5" fill="#57606a">5</text>
+  <line x1="586.0" y1="330.1" x2="1001.0" y2="330.1" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="333.6" text-anchor="end" font-size="10.5" fill="#57606a">10</text>
+  <line x1="586.0" y1="271.6" x2="1001.0" y2="271.6" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="275.1" text-anchor="end" font-size="10.5" fill="#57606a">10²</text>
+  <line x1="586.0" y1="213.1" x2="1001.0" y2="213.1" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="216.6" text-anchor="end" font-size="10.5" fill="#57606a">10³</text>
+  <line x1="586.0" y1="154.7" x2="1001.0" y2="154.7" stroke="#eaeef2" stroke-width="1"/>
+  <text x="578.0" y="158.2" text-anchor="end" font-size="10.5" fill="#57606a">10⁴</text>
+  <text x="793.5" y="418.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2328">Number of users N</text>
+  <text x="538.0" y="264.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1f2328" transform="rotate(-90 538.0 264.0)">Competitive ratio</text>
+  <path d="M 586.00 335.74 L 669.00 300.54 L 752.00 265.33 L 835.00 230.13 L 918.00 194.93 L 1001.00 159.73" fill="none" stroke="#c0392b" stroke-width="2.3" stroke-dasharray="6,4"/>
+  <text x="995.0" y="175.7" text-anchor="end" font-size="10" font-weight="700" fill="#c0392b">8,192× (No CSIT)</text>
+  <line x1="586.0" y1="343.78" x2="1001.0" y2="343.78" stroke="#1b4f72" stroke-width="2.3"/>
+  <text x="997.0" y="338.8" text-anchor="end" font-size="9.8" font-weight="700" fill="#1b4f72">3+2√2 ≈ 5.83</text>
+  <path d="M 586.00 368.35 L 634.55 355.10 L 1001.00 355.10" fill="none" stroke="#117864" stroke-width="2.3"/>
+  <text x="997.0" y="350.1" text-anchor="end" font-size="9.8" font-weight="700" fill="#117864">2+√3 ≈ 3.73</text>
+  <line x1="586.0" y1="362.49" x2="1001.0" y2="362.49" stroke="#6c3483" stroke-width="1.9" stroke-dasharray="6,3,2,3"/>
+  <path d="M 586.00 374.96 L 669.00 367.61 L 752.00 362.85 L 835.00 359.50 L 918.00 357.02 L 1001.00 355.10" fill="none" stroke="#1b4f72" stroke-width="1.9" stroke-dasharray="2.5,3"/>
+  <circle cx="586.00" cy="374.96" r="3.30" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="669.00" cy="367.61" r="3.30" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="752.00" cy="362.85" r="3.30" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="835.00" cy="359.50" r="3.30" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="918.00" cy="357.02" r="3.30" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <circle cx="1001.00" cy="355.10" r="3.30" fill="#ffffff" stroke="#1b4f72" stroke-width="1.8"/>
+  <polygon points="586.00,365.00 591.06,370.94 586.00,376.88 580.94,370.94" fill="#d35400"/>
+  <polygon points="634.55,359.57 639.61,365.51 634.55,371.45 629.49,365.51" fill="#d35400"/>
+  <polygon points="669.00,353.00 670.68,357.51 675.49,357.71 671.72,360.70 673.01,365.34 669.00,362.68 664.99,365.34 666.28,360.70 662.51,357.71 667.32,357.51" fill="#1f2328"/>
+</svg>
